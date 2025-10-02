@@ -80,8 +80,22 @@
 	2. sklearn 框架 包 复用 [scikit-learn: machine learning in Python — scikit-learn 1.7.2 documentation](https://scikit-learn.org/stable/index.html) 
 
 ## quiz
-论文检索实战：10分钟内 根据题目，完成关键词整理 论文检索 
-20:43
+
+> [!quiz] 20:50
+> 论文检索实战：10分钟内 根据题目，完成关键词整理 论文检索 
+> 
+
+> [!question] 下载论文的PDF权限/渠道问题 
+> DOI
+> 1. Scihub：[Sci-Hub: removing barriers in the way of science](https://sci-hub.ren/) 
+> 2. Annas > SciDB: [Anna’s Archive: LibGen (Library Genesis), Sci-Hub, Z-Library in one place - Anna’s Archive](https://annas-archive.org/)
+> 3. 求助老师
+
+> [!NOTE] 检索渠道
+> 1. [Google Scholar](https://scholar.google.com/) 
+> 2. [Perplexity](https://www.perplexity.ai/) ![[Pasted image 20251002205221.png]]
+> 3. [JSTOR Home](https://www.jstor.org/) 
+
 
 ### 作业 
 
