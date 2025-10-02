@@ -10,7 +10,8 @@
 		- 可视化
 			- 流程图
 			- 示意图
-				- ![[Pasted image 20251002194532.png|400]]
+				- <img width="788" height="823" alt="Pasted image 20251002194532" src="https://github.com/user-attachments/assets/dd62b2b7-b279-4810-901d-8af4cbee7443" />
+
 			- 结果图
 		- 排版
 		- 针对题目中的每个问题：明确的结果（画图、列表格）
