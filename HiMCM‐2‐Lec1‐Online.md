@@ -79,7 +79,7 @@
 		4. 降维
 	2. sklearn 框架 包 复用 [scikit-learn: machine learning in Python — scikit-learn 1.7.2 documentation](https://scikit-learn.org/stable/index.html) 
 
-## quiz
+## quiz 
 
 > [!quiz] 20:50
 > 论文检索实战：10分钟内 根据题目，完成关键词整理 论文检索 
@@ -97,7 +97,7 @@
 > 3. [JSTOR Home](https://www.jstor.org/) 
 
 
-### 作业 
+## 作业 
 
 1. 注册Github账号，配置SSH（账户）
 2. 下载[Obsidian - Sharpen your thinking](https://obsidian.md/)并尝试试用其记笔记，完成作业5
@@ -109,5 +109,6 @@
 	2. Conda：[Conda Documentation — conda 25.9.0 documentation](https://docs.conda.io/projects/conda/en/stable/) （Miniconda）
 	3. VScode： https://vscode.dev/
 	4. 熟悉Terminal试用（Win的同学建议安装WSL2 [安装 WSL | Microsoft Learn](https://learn.microsoft.com/zh-cn/windows/wsl/install)）
-7. 
+
+
 
