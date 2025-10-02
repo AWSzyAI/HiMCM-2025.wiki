@@ -93,7 +93,9 @@
 
 > [!NOTE] 检索渠道
 > 1. [Google Scholar](https://scholar.google.com/) 
-> 2. [Perplexity](https://www.perplexity.ai/) ![[Pasted image 20251002205221.png]]
+> 2. [Perplexity](https://www.perplexity.ai/) 
+<img width="996" height="439" alt="Pasted image 20251002205221" src="https://github.com/user-attachments/assets/5dfed6de-b28a-477a-b650-a1a62a352f1b" />
+
 > 3. [JSTOR Home](https://www.jstor.org/) 
 
 
